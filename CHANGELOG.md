@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Deprecated
+
+- **`VgwortSettingsService` is deprecated and will be removed in 2.0.** The extension does not
+  use the class itself. It reads the API access, the test mode, and the publisher account, which
+  only the Pro extension needs. Code that reads the site settings can use
+  `Site::getSettings()`. The class stays in 1.x and behaves as before.
+
 ## [1.0.4] — 2026-12-08
 
 ### Changed
