@@ -172,7 +172,7 @@ Like TYPO3 Core, `EXT:vgwort` is licensed under **GPL-2.0-or-later**.
 ## Credits
 
 VG Wort was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=vgwort&utm_medium=readme), Stuttgart, Germany.
 
 [Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=vgwort&utm_medium=readme)
 that help us deliver value in client projects. As part of our work, we focus on
