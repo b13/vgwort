@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3] — 2026-12-07
+
+### Changed
+
+- **Package links point to b13.com.** The Packagist homepage is the extension page, the
+  "Docs" link on Packagist and the manual link in the TER open the documentation on b13.com,
+  and the TER entry links the GitHub repository and issue tracker. Publishing a tag now
+  updates these TER links as well.
+
 ### Documentation
 
 - **The documentation lives in `Documentation/`**, split into chapters: installation, page
