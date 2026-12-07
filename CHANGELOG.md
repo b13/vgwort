@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- **The documentation lives in `Documentation/`**, split into chapters: installation, page
+  fields, frontend output, privacy and consent, and what VG Wort Pro adds. The README keeps
+  installation and a short privacy note, and links the chapters and the documentation on
+  b13.com. It now also names `extension:setup`, says that without the site set the fields
+  stay hidden, and gives a smoke test. Links to b13.com use the same UTM parameters as the
+  other b13 extensions.
+
 ## [1.0.2] — 2026-11-24
 
 ### Documentation
