@@ -3,14 +3,21 @@
 	"type": "typo3-cms-extension",
 	"description": "VG Wort tracking pixel for your TYPO3 pages",
 	"license": "GPL-2.0-or-later",
+	"homepage": "https://b13.com/typo3-extensions/vgwort?utm_source=packagist&utm_medium=referral&utm_campaign=vgwort",
 	"authors": [
 		{
 			"name": "b13 GmbH",
 			"email": "typo3@b13.com",
-			"homepage": "https://b13.com",
+			"homepage": "https://b13.com/?utm_source=packagist&utm_medium=referral&utm_campaign=vgwort",
 			"role": "Developer"
 		}
 	],
+	"support": {
+		"docs": "https://b13.com/typo3-extensions/vgwort/documentation?utm_source=packagist&utm_medium=referral&utm_campaign=vgwort",
+		"email": "typo3@b13.com",
+		"issues": "https://github.com/b13/vgwort/issues",
+		"source": "https://github.com/b13/vgwort"
+	},
 	"require": {
 		"php": "^8.2",
 		"typo3/cms-core": "^13.4 || ^14.3",
