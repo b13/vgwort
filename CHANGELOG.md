@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   b13.com. It now also names `extension:setup`, says that without the site set the fields
   stay hidden, and gives a smoke test. Links to b13.com use the same UTM parameters as the
   other b13 extensions.
+- **Screenshots of the page fields and the Info module.** The VG Wort tab of the page
+  properties and the VG Wort Tracking Overview are shown in the page fields chapter. The images
+  are recorded with Playwright against a TYPO3 v14 instance in DDEV, so they can be
+  regenerated after a backend change.
 
 ## [1.0.2] — 2026-11-24
 

@@ -9,6 +9,8 @@ The extension adds a **VG Wort** tab to the page properties, with two fields:
 | `tx_vgwort_pixel` | Tracking Pixel | The public identification code of the counting pixel (*Öffentlicher Identifikationscode*) |
 | `tx_vgwort_ignore` | Ignore for VG Wort | Excludes the page: no pixel is printed, and the pixel field is hidden |
 
+![The page properties of a standard page with the "VG Wort" tab open, between "Metadata" and "Appearance". The section "Tracking" holds the switch "Ignore for VG Wort", which is off, and below it the field "Tracking Pixel" with a 32-character public identification code and the hint "Public identification code (Öffentlicher Identifikationscode)".](Images/page-properties-vgwort.png)
+
 Both fields are not translatable: a translated page uses the pixel and the
 ignore flag of its default-language page.
 
@@ -42,6 +44,8 @@ their title, pixel code and URL path—useful to see which pages still lack a
 pixel, or to find a code that was entered twice. The module comes from the
 system extension `typo3/cms-info`, which the extension suggests but does not
 require.
+
+![The "Pagetree overview" of the Info module for the page "Home", with the depth set to "3 levels" and the type "VG Wort Tracking Overview". The table lists every page with its title, tracking pixel and URL segment. Three of the four pages under "Articles" show a 32-character pixel code; "Choosing a Page Tree Structure", "Home", "Articles" and "Imprint" have none.](Images/info-module-vgwort-overview.png)
 
 The overview shows what is in the database. Whether a pixel was ever reported
 to VG Wort, or is assigned to two pages at once, is not something this
