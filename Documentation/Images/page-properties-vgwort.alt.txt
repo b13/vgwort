@@ -1,0 +1,1 @@
+The page properties of a standard page with the "VG Wort" tab open, between "Metadata" and "Appearance". The section "Tracking" holds the switch "Ignore for VG Wort", which is off, and below it the field "Tracking Pixel" with a 32-character public identification code and the hint "Public identification code (Öffentlicher Identifikationscode)".
