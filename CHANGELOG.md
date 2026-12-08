@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.4] — 2026-12-08
+
+### Changed
+
+- **Release notes in the TER.** The upload comment of a TER release is now
+  taken from the notes of the GitHub release. Before, a release created on
+  GitHub showed the message of the tagged commit.
+
 ## [1.0.3] — 2026-12-07
 
 ### Changed
