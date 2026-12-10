@@ -2,12 +2,6 @@
 /Tests/ export-ignore
 /Build/ export-ignore
 
-# Documentation images pipeline (Tests/playwright/screenshots/README.md)
-/.ddev/ export-ignore
-/package.json export-ignore
-/package-lock.json export-ignore
-/playwright.screenshots.config.ts export-ignore
-
 # Git and CI metadata
 /.gitattributes export-ignore
 /.gitignore export-ignore
