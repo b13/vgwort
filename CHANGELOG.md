@@ -7,12 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-31
+
 ### Deprecated
 
 - **`VgwortSettingsService` is deprecated and will be removed in 2.0.** The extension does not
   use the class itself. It reads the API access, the test mode, and the publisher account, which
   only the Pro extension needs. Code that reads the site settings can use
   `Site::getSettings()`. The class stays in 1.x and behaves as before.
+
+### Documentation
+
+- **Updated screenshots.** The images of the page fields and the Info module show the current
+  TYPO3 v14 backend.
 
 ## [1.0.4] — 2026-12-08
 
